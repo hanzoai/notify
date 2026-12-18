@@ -16,8 +16,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/dbx"
+	"hanzo.ai/base/core"
+	"hanzo.ai/dbx"
 
 	"github.com/hanzoai/notify/internal/schema"
 	"github.com/hanzoai/notify/pkg/types"

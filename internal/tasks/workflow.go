@@ -3,7 +3,7 @@ package tasks
 import (
 	"time"
 
-	"github.com/hanzoai/tasks/pkg/sdk/workflow"
+	"hanzo.ai/tasks/pkg/sdk/workflow"
 )
 
 // SendInput is the workflow + activity input. One pair per recipient.

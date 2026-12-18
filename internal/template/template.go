@@ -19,9 +19,9 @@ import (
 	"slices"
 	texttemplate "text/template"
 
-	"github.com/hanzoai/base"
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/dbx"
+	"hanzo.ai/base"
+	"hanzo.ai/base/core"
+	"hanzo.ai/dbx"
 
 	"github.com/hanzoai/notify/internal/schema"
 )

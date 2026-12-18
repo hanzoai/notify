@@ -3,10 +3,10 @@ package routes
 import (
 	"net/http"
 
-	"github.com/hanzoai/base"
-	"github.com/hanzoai/base/apis"
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/tools/router"
+	"hanzo.ai/base"
+	"hanzo.ai/base/apis"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/tools/router"
 
 	"github.com/hanzoai/notify/internal/schema"
 	"github.com/hanzoai/notify/pkg/types"

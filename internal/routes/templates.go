@@ -4,11 +4,11 @@ import (
 	"net/http"
 	"slices"
 
-	"github.com/hanzoai/base"
-	"github.com/hanzoai/base/apis"
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/tools/router"
-	"github.com/hanzoai/dbx"
+	"hanzo.ai/base"
+	"hanzo.ai/base/apis"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/tools/router"
+	"hanzo.ai/dbx"
 
 	"github.com/hanzoai/notify/internal/schema"
 	"github.com/hanzoai/notify/internal/template"

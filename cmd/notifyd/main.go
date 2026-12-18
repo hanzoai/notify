@@ -14,9 +14,9 @@ import (
 	"log"
 	"os"
 
-	"github.com/hanzoai/base"
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/plugins/platform"
+	"hanzo.ai/base"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/plugins/org"
 
 	"github.com/hanzoai/notify/internal/boot"
 	"github.com/hanzoai/notify/internal/kmsbridge"
@@ -42,7 +42,7 @@ func main() {
 	// kmsbridge speaks HTTP — so the normalized HTTP endpoint that the rest of
 	// this process uses is exactly what must NOT be handed to base. Unset,
 	// base uses its own in-cluster ZAP default.
-	platform.MustRegister(app, platform.PlatformConfig{
+	org.MustRegister(app, org.Config{
 		IAMEndpoint:     iamEndpoint,
 		IAMClientID:     os.Getenv("IAM_CLIENT_ID"),
 		IAMClientSecret: os.Getenv("IAM_CLIENT_SECRET"),

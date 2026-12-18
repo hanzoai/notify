@@ -16,7 +16,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/hanzoai/base/core"
+	"hanzo.ai/base/core"
 
 	"github.com/hanzoai/notify/internal/router"
 )

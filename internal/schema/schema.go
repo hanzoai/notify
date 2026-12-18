@@ -19,8 +19,8 @@
 package schema
 
 import (
-	"github.com/hanzoai/base"
-	"github.com/hanzoai/base/core"
+	"hanzo.ai/base"
+	"hanzo.ai/base/core"
 )
 
 // Collection names. Hard-coded; this is the contract between the

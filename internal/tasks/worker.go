@@ -17,9 +17,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/hanzoai/tasks/pkg/sdk/client"
-	"github.com/hanzoai/tasks/pkg/sdk/worker"
-	luxlog "github.com/luxfi/log"
+	"hanzo.ai/tasks/pkg/sdk/client"
+	"hanzo.ai/tasks/pkg/sdk/worker"
+	luxlog "lux.network/log"
 )
 
 // Config is the worker's runtime configuration. Mirrors auto's engine.Config.

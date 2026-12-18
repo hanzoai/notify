@@ -3,8 +3,8 @@ package routes
 import (
 	"net/http"
 
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/tools/router"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/tools/router"
 )
 
 // mountHealth installs the K8s-probe path. Base itself already serves

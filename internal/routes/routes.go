@@ -10,8 +10,8 @@ package routes
 import (
 	"net/http"
 
-	"github.com/hanzoai/base"
-	"github.com/hanzoai/base/core"
+	"hanzo.ai/base"
+	"hanzo.ai/base/core"
 
 	"github.com/hanzoai/notify/internal/kmsbridge"
 	"github.com/hanzoai/notify/internal/tasks"

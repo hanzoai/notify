@@ -20,8 +20,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/dbx"
+	"hanzo.ai/base/core"
+	"hanzo.ai/dbx"
 
 	"github.com/hanzoai/notify"
 	"github.com/hanzoai/notify/internal/kmsbridge"

@@ -5,8 +5,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/tests"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/tests"
 
 	"github.com/hanzoai/notify/internal/schema"
 )
